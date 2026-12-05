@@ -1,61 +1,79 @@
-# Brain Games (Python)
+# Brain Games
 
-The game consists of five console mini-games:
+Brain Games is a collection of five console-based mini-games.
 
-# Installation
-Run the following commands in the given order:
+## Installation
 
-```
+Run the following commands in order:
+
+```bash
 make install
-
 make build
-
 make package-install
 ```
 
 ## Brain Even
-Type 
-```
+
+Start the game by running:
+
+```bash
 brain-even
 ```
-in the console to start the game.
-The game shows a random number, and you need to answer 'yes' if the number is even or
-'no' if the number is odd:
-[![asciicast](./assets/brain-even.gif)](https://asciinema.org/a/1270824)
+
+You will be given a random number. Your task is to determine whether it is even or odd.
+
+- Type `yes` if the number is even.
+- Type `no` if the number is odd.
+
+[![Brain Even](./assets/brain-even.gif)](https://asciinema.org/a/1270824)
 
 ## Brain Calc
-Type 
-```
+
+Start the game by running:
+
+```bash
 brain-calc
 ```
-in the console to start the game.
-The game shows a simple mathematical expression, and you need to type the correct number
-as the result of the expression:
-[![asciicast](https://asciinema.org/a/1270912.svg)](https://asciinema.org/a/1270912)
+
+You will be given a mathematical expression. Calculate the result and enter the correct answer.
+
+[![Brain Calc](./assets/brain-calc.gif)](https://asciinema.org/a/1275767)
 
 ## Brain GCD
-Type 
-```
+
+Start the game by running:
+
+```bash
 brain-gcd
 ```
-in the console to start the game.
-You get two random numbers and need to figure out their greatest common divisor:
-[![asciicast](https://asciinema.org/a/1270915.svg)](https://asciinema.org/a/1270915)
+
+You will be given two random numbers. Your task is to find their greatest common divisor (GCD).
+
+[![Brain GCD](./assets/brain-gcd.gif)](https://asciinema.org/a/1275768)
 
 ## Brain Progression
-Type
-```
+
+Start the game by running:
+
+```bash
 brain-progression
 ```
-in the console to start the game.
-You get a progression with a hidden number (..), and you need to figure out the hidden number:
-[![asciicast](https://asciinema.org/a/1271557.svg)](https://asciinema.org/a/1271557)
+
+You will be given an arithmetic progression with one missing number, represented by `..`. Your task is to find the missing number.
+
+[![Brain Progression](./assets/brain-progression.gif)](https://asciinema.org/a/1275769)
 
 ## Brain Prime
-Type
-```
+
+Start the game by running:
+
+```bash
 brain-prime
 ```
-in the console to start the game.
-You get a random number and need to decide if it's prime or not:
-[![asciicast](https://asciinema.org/a/1271559.svg)](https://asciinema.org/a/1271559)
+
+You will be given a random number. Your task is to determine whether it is prime.
+
+- Type `yes` if the number is prime.
+- Type `no` if it is not prime.
+
+[![Brain Prime](./assets/brain-prime.gif)](https://asciinema.org/a/1275771)
